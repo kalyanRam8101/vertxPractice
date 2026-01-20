@@ -1,0 +1,9 @@
+target/
+*.iml
+.idea/
+.vscode/
+.DS_Store
+minikube-darwin-arm64
+*.log
+*.tmp
+*.swp
